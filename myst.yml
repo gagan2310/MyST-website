@@ -1,8 +1,8 @@
 version: 1
 project:
-  title: Website Title
+  title: Gagandeep Singh
   authors:
-    - name: Author Name
+    - name: Gagandeep Singh
   copyright: '2026'
   exclude:
     - _build
