@@ -9,10 +9,10 @@ project:
     - Thumbs.db
     - .DS_Store
     - '**.ipynb_checkpoints'
-  github: username/book-template
+  github: gagan2310/repo
   # thebe:
   #   binder:
-  #     repo: username/book-template
+  #     repo: gagan2310/repo
   #     provider: github
   #     url: https://mybinder.org
   #     ref: main
@@ -20,16 +20,22 @@ project:
     - book/references.bib
   toc:
     - file: index.md
-    - title: Preface
+    - title: About
       children:
-        - file: book/preface.md
-    - title: Getting Started
+        - file: Education
+        - file: Appointments
+    - title: Research
       children:
-        - file: book/part01/getting-started.md
-        - file: book/part01/installation.md
-    - title: Examples
+        - file: Research Areas
+        - file: Journal Articles
+        - file: Book Chapters
+        - file: Research Projects
+    - title: Work Experience
       children:
-        - file: book/part02/first-example.md
+        - file: Courses at Graphic Era University
+        - file: Courses at DIT University
+        - file: Courses at Shivalik College of Engineering
+   
 site:
   options:
     logo: logo.png
